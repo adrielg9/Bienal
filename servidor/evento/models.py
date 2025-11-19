@@ -11,7 +11,6 @@ class Evento(models.Model):
 
     # Relación muchos a muchos con Escultor a través del modelo intermedio ParticipacionEscultor
     escultores = models.ManyToManyField(Escultor, through='ParticipacionEscultor', related_name='eventos_escultores')
-
     def __str__(self):
         return f"{self.titulo} - {self.fecha}"
 
